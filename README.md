@@ -1,6 +1,5 @@
 # This will keep the original description from **[Ale7208](https://github.com/Ale7208/Geometry-Dash-Webport)**
-~~**Unfortunately the servers do not work**~~
-## Servers work now and you cannot download songs so enjoy silence, this is a page to resort the original factor page getting blocked by school extensions.
+**Unfortunately the servers do not work sometimes for some reason**
 
 # Geometry Dash Webport
 
