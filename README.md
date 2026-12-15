@@ -1,4 +1,5 @@
 # This will keep the original description from **[Ale7208](https://github.com/Ale7208/Geometry-Dash-Webport)**
+**Unfortunately the servers do not work**
 
 # Geometry Dash Webport
 
